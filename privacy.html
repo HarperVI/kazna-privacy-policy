@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Политика конфиденциальности — Казна</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+
+  body {
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+    font-size: 16px;
+    line-height: 1.75;
+    color: #1a1a1a;
+    background: #fff;
+  }
+
+  .container {
+    max-width: 740px;
+    margin: 0 auto;
+    padding: 64px 24px 96px;
+  }
+
+  .page-header {
+    margin-bottom: 48px;
+    padding-bottom: 32px;
+    border-bottom: 1px solid #e5e5e5;
+  }
+
+  .app-name {
+    font-size: 13px;
+    font-weight: 500;
+    color: #888;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    margin-bottom: 12px;
+  }
+
+  h1 {
+    font-size: 32px;
+    font-weight: 600;
+    line-height: 1.25;
+    color: #111;
+    margin-bottom: 16px;
+  }
+
+  .meta { font-size: 14px; color: #888; }
+
+  .toc {
+    background: #f7f7f7;
+    border-radius: 10px;
+    padding: 20px 24px;
+    margin-bottom: 48px;
+  }
+
+  .toc-title {
+    font-size: 12px;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    color: #888;
+    margin-bottom: 12px;
+  }
+
+  .toc ol { padding-left: 18px; margin: 0; }
+  .toc li { margin-bottom: 4px; font-size: 14px; }
+  .toc a { color: #1a1a1a; text-decoration: none; }
+  .toc a:hover { text-decoration: underline; }
+
+  section { margin-bottom: 40px; }
+
+  h2 {
+    font-size: 20px;
+    font-weight: 600;
+    color: #111;
+    margin-bottom: 16px;
+    scroll-margin-top: 24px;
+  }
+
+  p { color: #333; margin-bottom: 12px; }
+  p:last-child { margin-bottom: 0; }
+
+  ul, ol { padding-left: 22px; margin-bottom: 12px; color: #333; }
+  li { margin-bottom: 6px; }
+
+  strong { font-weight: 600; color: #111; }
+
+  .contact-block {
+    background: #f7f7f7;
+    border-radius: 10px;
+    padding: 20px 24px;
+  }
+
+  .contact-block p { margin-bottom: 6px; font-size: 15px; }
+
+  a { color: #1a1a1a; text-decoration: underline; }
+
+  footer {
+    margin-top: 64px;
+    padding-top: 24px;
+    border-top: 1px solid #e5e5e5;
+    font-size: 13px;
+    color: #aaa;
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 8px;
+  }
+
+  @media (max-width: 540px) {
+    h1 { font-size: 26px; }
+    .container { padding: 40px 20px 72px; }
+  }
+</style>
+</head>
+<body>
+<div class="container">
+
+  <header class="page-header">
+    <div class="app-name">Казна · Nivo Studio</div>
+    <h1>Политика конфиденциальности</h1>
+    <div class="meta">Редакция от 20 марта 2026 г.</div>
+  </header>
+
+  <nav class="toc">
+    <div class="toc-title">Содержание</div>
+    <ol>
+      <li><a href="#s1">Общие положения</a></li>
+      <li><a href="#s2">Данные, хранимые на устройстве</a></li>
+      <li><a href="#s3">Обращения к внешним сервисам</a></li>
+      <li><a href="#s4">Разрешения приложения</a></li>
+      <li><a href="#s5">Экспорт и импорт данных</a></li>
+      <li><a href="#s6">Дети</a></li>
+      <li><a href="#s7">Изменения в политике</a></li>
+      <li><a href="#s8">Контакты</a></li>
+    </ol>
+  </nav>
+
+  <section id="s1">
+    <h2>1. Общие положения</h2>
+    <p>Настоящая Политика конфиденциальности описывает, как приложение «Казна» (далее — <strong>Приложение</strong>), разработанное <strong>Nivo Studio</strong>, обрабатывает данные пользователей.</p>
+    <p>Используя Приложение, вы соглашаетесь с условиями настоящей Политики.</p>
+    <p>Приложение предназначено для личного учёта доходов и расходов. Мы придерживаемся двух принципов:</p>
+    <ul>
+      <li>Ваши финансовые данные принадлежат только вам и хранятся исключительно на вашем устройстве.</li>
+      <li>Мы запрашиваем только те разрешения, которые необходимы для работы Приложения.</li>
+    </ul>
+  </section>
+
+  <section id="s2">
+    <h2>2. Данные, хранимые на устройстве</h2>
+    <p>Приложение хранит следующие данные <strong>исключительно локально</strong> на вашем устройстве в защищённой базе данных. Эти данные не передаются на серверы разработчика и не доступны третьим лицам:</p>
+    <ul>
+      <li><strong>Счета</strong> — название, баланс, валюта, иконка, цвет.</li>
+      <li><strong>Транзакции</strong> — сумма, дата, категория, заметка, валюта, курс на момент создания.</li>
+      <li><strong>Категории</strong> — название, иконка, цвет.</li>
+      <li><strong>Настройки</strong> — тема оформления, базовая валюта, параметры Premium-подписки, включение вибрации и анимаций.</li>
+    </ul>
+    <p>Мы не имеем доступа к этим данным.</p>
+  </section>
+
+  <section id="s3">
+    <h2>3. Обращения к внешним сервисам</h2>
+    <p>Приложение обращается к внешнему источнику исключительно для получения официальных курсов валют:</p>
+    <ul>
+      <li><strong>Источник:</strong> Центральный банк Российской Федерации (cbr.ru).</li>
+      <li><strong>Данные:</strong> официальные курсы валют USD, EUR, KZT, CNY.</li>
+      <li><strong>Периодичность:</strong> автоматически один раз в сутки (около 18:30 МСК) и по запросу пользователя.</li>
+      <li><strong>Передача личных данных:</strong> запросы не содержат никаких персональных данных.</li>
+    </ul>
+    <p>Никакие другие внешние сервисы, аналитические системы, рекламные SDK или трекеры в Приложении не используются.</p>
+  </section>
+
+  <section id="s4">
+    <h2>4. Разрешения приложения</h2>
+    <p>Приложение запрашивает следующие системные разрешения:</p>
+    <ul>
+      <li><strong>Интернет</strong> — для загрузки курсов валют с сайта ЦБ РФ.</li>
+      <li><strong>Вибрация</strong> — для тактильной обратной связи (может быть отключена в настройках).</li>
+      <li><strong>Фоновые задачи (WorkManager)</strong> — для планового обновления курсов валют.</li>
+      <li><strong>Уведомления</strong> — для напоминаний об истечении срока Premium-подписки.</li>
+    </ul>
+  </section>
+
+  <section id="s5">
+    <h2>5. Экспорт и импорт данных</h2>
+    <p>Приложение позволяет экспортировать данные в файл формата CSV и импортировать их обратно. Файл сохраняется в память устройства и никуда не отправляется автоматически. Пользователь самостоятельно управляет созданными файлами резервных копий.</p>
+  </section>
+
+  <section id="s6">
+    <h2>6. Дети</h2>
+    <p>Приложение не предназначено для детей до 12 лет. Мы сознательно не собираем данные несовершеннолетних пользователей.</p>
+  </section>
+
+  <section id="s7">
+    <h2>7. Изменения в политике</h2>
+    <p>При существенных изменениях мы обновим эту страницу и изменим дату редакции. Рекомендуем периодически проверять актуальность документа.</p>
+    <p>Продолжение использования Приложения после публикации обновлённой Политики означает ваше согласие с внесёнными изменениями.</p>
+  </section>
+
+  <section id="s8">
+    <h2>8. Контакты</h2>
+    <p>По вопросам, связанным с конфиденциальностью данных, обращайтесь:</p>
+    <div class="contact-block">
+      <p><strong>Nivo Studio</strong></p>
+      <p>Электронная почта: <a href="/cdn-cgi/l/email-protection#85ece9e4abb7b5b5b4c5fce4abf7f0"><span class="__cf_email__" data-cfemail="20494c410e121010116059410e5255">[email&#160;protected]</span></a></p>
+    </div>
+  </section>
+
+  <footer>
+    <span>© 2026 Nivo Studio</span>
